@@ -7,8 +7,8 @@
 <h1 align="center">Hey, I'm Keylin ✿</h1>
 
 <p align="center">
-  <em>Creative mind, curious soul &amp; developer in progress.</em><br/>
-  Somewhere between code, art, music, nature and technology.
+  <em>Junior Software Developer · Madrid, Spain</em><br/>
+  Curious mind, creative soul and lifelong learner.
 </p>
 
 <p align="center">
@@ -18,33 +18,49 @@
 
 ---
 
-### 🌱 A little about me
+### 🌱 About me
 
-I'm a software development student currently studying **Multiplatform Application Development (DAM)**.
+I'm a Junior Software Developer currently pursuing a degree in **Multiplatform Application Development (DAM)** in Madrid.
 
-I enjoy exploring technology, building things from scratch and finding creative ways to bring ideas to life. I'm interested in both backend and frontend development, and I love discovering how different technologies come together to create useful applications.
+My journey into technology began in 2023, driven by my interest in creativity, innovation, critical thinking and building useful things. Since then, I've complemented my academic studies with in-depth technical training and practical experience.
 
-- 🎓 Studying Multiplatform Application Development (DAM).
-- 💻 Exploring Java development, Spring Boot and web technologies.
-- 🌿 Interested in backend development, databases and software development.
-- 🎨 Passionate about art, design, indie music, nature and creativity.
-- ☕ Always curious, always learning, always experimenting.
+I completed an internship at **Iconstudio Madrid**, where I worked on website development and maintenance, created pages, adapted designs, implemented features and fixed issues using WordPress and web technologies.
+
+I'm still exploring the different areas of software development, but I'm particularly drawn to **backend development**: I enjoy databases, application logic and the challenge of solving complex problems. I'm looking forward to deepening my knowledge of Python, NoSQL databases and mobile application development.
+
+I'm detail-oriented, organized and curious. I value commitment, collaboration and taking ownership of the work I do. I'm currently looking for an internship or my first professional opportunity in software development, where I can contribute, learn from others and keep growing.
+
+### 💼 Experience
+
+**Web Development Intern · Iconstudio Madrid**  
+*Madrid, Spain*
+
+- Created and maintained web pages using WordPress.
+- Adapted website layouts and designs to meet project needs.
+- Implemented website features using HTML, CSS, JavaScript and PHP.
+- Identified and fixed issues as part of website maintenance.
+- Worked both independently and as part of a team.
+- Communicated with colleagues and coordinated tasks through email and Trello.
+- Gained hands-on experience with WordPress and practical website workflows.
 
 ### 💻 Tech stack
 
-**Languages & web**
+**Languages & web technologies**
 
 ![Java](https://img.shields.io/badge/Java-263D32?style=flat-square&logo=openjdk&logoColor=E9E0CF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-263D32?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-263D32?style=flat-square&logo=php&logoColor=E9E0CF)
 ![SQL](https://img.shields.io/badge/SQL-263D32?style=flat-square&logo=mysql&logoColor=E9E0CF)
 ![HTML5](https://img.shields.io/badge/HTML5-263D32?style=flat-square&logo=html5&logoColor=E9E0CF)
 ![CSS3](https://img.shields.io/badge/CSS3-263D32?style=flat-square&logo=css3&logoColor=E9E0CF)
 
-**Frameworks & libraries**
+**Frameworks, platforms & libraries**
 
 ![Spring](https://img.shields.io/badge/Spring-783D48?style=flat-square&logo=spring&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-783D48?style=flat-square&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-783D48?style=flat-square&logo=react&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-783D48?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-783D48?style=flat-square&logo=elementor&logoColor=white)
 
 **IDEs & development tools**
 
@@ -53,6 +69,7 @@ I enjoy exploring technology, building things from scratch and finding creative 
 ![VS Code](https://img.shields.io/badge/VS_Code-B5A77D?style=flat-square&logo=visualstudiocode&logoColor=263D32)
 ![Git](https://img.shields.io/badge/Git-B5A77D?style=flat-square&logo=git&logoColor=263D32)
 ![GitHub](https://img.shields.io/badge/GitHub-B5A77D?style=flat-square&logo=github&logoColor=263D32)
+![Trello](https://img.shields.io/badge/Trello-B5A77D?style=flat-square&logo=trello&logoColor=263D32)
 
 **Operating systems & virtualization**
 
@@ -60,15 +77,32 @@ I enjoy exploring technology, building things from scratch and finding creative 
 ![Windows](https://img.shields.io/badge/Windows-263D32?style=flat-square&logo=windows&logoColor=E9E0CF)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-263D32?style=flat-square&logo=virtualbox&logoColor=E9E0CF)
 
-### 🍂 What I'm working on
+### 🌿 Currently exploring
 
-A growing collection of projects, experiments and learning experiences. I'm continuously developing my skills, exploring new technologies and documenting my journey as a developer.
+- Python
+- NoSQL databases
+- Mobile application development
+- Backend development and software architecture
+
+### 🛠️ Projects
+
+A mix of academic and personal projects where I put what I'm learning into practice, experiment with technologies and document my growth as a developer.
+
+### 🌍 Languages
+
+- 🇪🇸 **Spanish:** Native
+- 🇬🇧 **English:** C1 — Advanced
+- 🇫🇷 **French:** Intermediate
 
 ### ✧ Beyond the code
 
-When I'm not coding, you'll probably find me listening to indie music, exploring art, spending time in nature or finding inspiration in the little things.
+When I'm not coding, you'll probably find me exploring botany and herbalism, discovering teas and infusions, crocheting or making something by hand. I enjoy crafts, art, nature, indie music and learning languages.
 
-I believe creativity can be found everywhere, even in a line of code.
+I also love organizing, fixing things and finding thoughtful solutions to everyday problems. For me, curiosity and creativity don't belong to a single field — they can grow anywhere.
+
+### ✉️ Let's connect
+
+I'm open to connecting with developers, teams and people who enjoy learning and creating. Feel free to reach out via **email or LinkedIn**.
 
 ---
 
