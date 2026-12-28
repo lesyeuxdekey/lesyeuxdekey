@@ -16,6 +16,10 @@
   <img src="https://img.shields.io/badge/learning-every%20day-B5A77D?style=flat-square&labelColor=263D32" alt="learning every day" />
 </p>
 
+<p align="center">
+  <a href="https://lesyeuxdekey.github.io/"><strong>🌐 Explore my portfolio · les yeux de key ↗</strong></a>
+</p>
+
 ---
 
 ### 🌱 About me
@@ -114,6 +118,8 @@ I also love organizing, fixing things and finding thoughtful solutions to everyd
 ### ✉️ Let's connect
 
 I'm open to connecting with developers, teams and people who enjoy learning and creating. Feel free to reach out via [email](mailto:keylinjaimes13@gmail.com) or [LinkedIn](https://www.linkedin.com/in/keylinjaimes/).
+
+You can also explore my work and projects on my [personal portfolio](https://lesyeuxdekey.github.io/).
 
 <p align="center">
   <a href="mailto:keylinjaimes13@gmail.com">✉️ Email</a> · <a href="https://www.linkedin.com/in/keylinjaimes/">LinkedIn</a>
