@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f2e8d5"/><stop offset="1" stop-color="#d9c9aa"/></linearGradient>
+ <linearGradient id="forest" x2="1" y2="1"><stop stop-color="#263d32"/><stop offset="1" stop-color="#14251f"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 .09 0"/></filter>
+</defs>
+<rect width="1400" height="420" fill="url(#forest)"/>
+<path d="M0 0H1400V420H0Z" fill="url(#paper)" opacity=".96"/>
+<path d="M0 0H1400V34L1320 22 1240 40 1150 23 1050 38 950 18 850 35 750 20 650 38 550 19 450 37 350 20 250 38 150 18 70 35 0 20Z" fill="#783d48"/>
+<path d="M0 385L130 365 250 392 370 372 500 397 630 370 760 394 890 369 1020 396 1150 370 1280 394 1400 372V420H0Z" fill="#263d32"/>
+<g fill="none" stroke="#52684a" stroke-width="3" opacity=".8">
+ <path d="M72 340Q120 250 95 120M95 250q-55-20-62-70q52 8 62 70M100 210q52-30 52-83q-47 15-52 83M1300 355q-25-100 35-210m-26 135q-58-12-72-60q52 0 72 60m-18-100q45-30 43-77q-44 17-43 77"/>
+</g>
+<g fill="#a65d4e" opacity=".9"><circle cx="180" cy="100" r="13"/><circle cx="1160" cy="320" r="17"/><circle cx="1240" cy="95" r="10"/><circle cx="310" cy="330" r="8"/></g>
+<g fill="#e9e0cf" opacity=".9"><circle cx="180" cy="100" r="4"/><circle cx="1160" cy="320" r="5"/><circle cx="1240" cy="95" r="3"/></g>
+<g transform="translate(170 120) rotate(-8)"><rect width="190" height="190" fill="#f7efdf" stroke="#b5a77d" stroke-width="8"/><rect x="14" y="14" width="162" height="130" fill="#8b9275"/><path d="M14 120L70 65 102 95 138 50 176 95V144H14Z" fill="#263d32"/><path d="M14 14h162v130H14z" fill="#a9b39a" opacity=".35"/><text x="95" y="170" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#263d32">little moments</text></g>
+<g transform="translate(1080 110)"><rect width="205" height="150" rx="14" fill="#b5a77d" stroke="#263d32" stroke-width="8"/><rect x="18" y="18" width="169" height="105" rx="7" fill="#18251f"/><text x="102" y="82" text-anchor="middle" font-family="monospace" font-size="28" fill="#d9cba4">&lt;/&gt;_</text><rect x="85" y="150" width="35" height="28" fill="#8d795b"/><rect x="55" y="178" width="95" height="9" rx="4" fill="#8d795b"/></g>
+<g transform="translate(970 295)" fill="none" stroke="#783d48" stroke-width="5"><circle r="55"/><circle r="42"/><circle r="8" fill="#783d48"/><path d="M0-42V-8M0 8V42M-42 0H-8M8 0H42"/></g>
+<g fill="#263d32" font-family="Georgia,serif" text-anchor="middle">
+ <text x="700" y="175" font-size="76" font-style="italic">les yeux de key</text>
+ <text x="700" y="235" font-size="25" letter-spacing="7">CODE · ART · MUSIC · NATURE · TECH</text>
+</g>
+<path d="M500 265H900" stroke="#a65d4e" stroke-width="2"/>
+<g fill="#783d48" font-family="Georgia,serif" font-size="23" font-style="italic" text-anchor="middle"><text x="700" y="315">Stay curious. Keep creating. Let things grow.</text></g>
+<g fill="none" stroke="#263d32" stroke-width="3"><path d="M420 80q-28-30-55 0q25 22 55 0ZM955 75q30-40 60 0q-30 25-60 0Z"/></g>
+<rect width="1400" height="420" filter="url(#grain)" opacity=".22"/>
+</svg>
