@@ -86,7 +86,18 @@ I'm detail-oriented, organized and curious. I value commitment, collaboration an
 
 ### 🛠️ Projects
 
-A mix of academic and personal projects where I put what I'm learning into practice, experiment with technologies and document my growth as a developer.
+#### [Cerca Madrid](https://github.com/lesyeuxdekey/madrid-help)
+*A web app concept to help people experiencing homelessness in Madrid find nearby support services that are open now.*
+
+Currently developing a full-stack application that brings together information about food, shelters, showers and clothing resources, with a focus on accessibility, clarity and low-friction use.
+
+- **Backend:** Java 21, Spring Boot, Spring Data JPA, H2, JUnit 5 and MockMvc.
+- **Frontend:** React, Vite and CSS.
+- **Current features:** REST API, filtering by service type, open-now availability and next-opening information, including overnight schedules.
+- **Product focus:** accessible design, privacy-conscious choices and a simple experience without sign-up.
+- **Status:** Work in progress. Current development data is fictional and must not be used to locate real services.
+
+This is a personal project where I'm practising full-stack development while exploring product decisions, prioritisation and iterative development.
 
 ### 🌍 Languages
 
