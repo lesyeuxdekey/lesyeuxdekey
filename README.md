@@ -11,6 +11,11 @@
   Somewhere between code, art, music, nature and technology.
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/✿-creative%20developer-263D32?style=flat-square&labelColor=783D48" alt="creative developer" />
+  <img src="https://img.shields.io/badge/learning-every%20day-B5A77D?style=flat-square&labelColor=263D32" alt="learning every day" />
+</p>
+
 ---
 
 ### 🌱 A little about me
