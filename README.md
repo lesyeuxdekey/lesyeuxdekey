@@ -102,7 +102,11 @@ I also love organizing, fixing things and finding thoughtful solutions to everyd
 
 ### ✉️ Let's connect
 
-I'm open to connecting with developers, teams and people who enjoy learning and creating. Feel free to reach out via **email or LinkedIn**.
+I'm open to connecting with developers, teams and people who enjoy learning and creating. Feel free to reach out via [email](mailto:keylinjaimes13@gmail.com) or [LinkedIn](https://www.linkedin.com/in/keylinjaimes/).
+
+<p align="center">
+  <a href="mailto:keylinjaimes13@gmail.com">✉️ Email</a> · <a href="https://www.linkedin.com/in/keylinjaimes/">LinkedIn</a>
+</p>
 
 ---
 
