@@ -97,7 +97,7 @@ Currently developing a full-stack application that brings together information a
 - **Product focus:** accessible design, privacy-conscious choices and a simple experience without sign-up.
 - **Status:** Work in progress. Current development data is fictional and must not be used to locate real services.
 
-This is a personal project where I'm practising full-stack development while exploring product decisions, prioritisation and iterative development.
+This is an AI-generated project built with Claude: I took the Product Owner role, defining the problem, prioritising the backlog, making product and design decisions, and reviewing and running the generated code and tests. It documents my experience with product thinking, requirements, prioritisation and reviewing AI-assisted development.
 
 ### 🌍 Languages
 
